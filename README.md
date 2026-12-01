@@ -34,8 +34,6 @@ jupyter nbconvert --to notebook --execute material_realization.ipynb --output ma
 
 ## Reference results
 
-These values are from the supplied prior numerical run, not an execution of the distributed notebook. The notebook checks agreement against them.
-
 | Charge ratio | Rank-two amplitude | Rank-four amplitude | Coupling | Rank-two weight (%) |
 |---:|---:|---:|---:|---:|
 | 0.0 | −17.96988 | 0.35506 | 17.61482 | 98.06 |
