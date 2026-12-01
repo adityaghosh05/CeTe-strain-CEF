@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+numba
+jupyterlab
+nbconvert
+PyCrystalField @ git+https://github.com/asche1/PyCrystalField.git@master
